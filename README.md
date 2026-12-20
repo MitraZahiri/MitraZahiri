@@ -1,50 +1,27 @@
-<div align="center">
-  <img src="assets/header-v2.svg" width="100%" alt="Mitra Zahiri — Product Designer &amp; Developer" />
-</div>
+<img src="assets/header.svg" width="100%" alt="Mitra Zahiri, Product Designer &amp; Developer. From idea to working app." />
 
-<br>
+I design products and I build them, **from idea to working app**. I plan the user flow, design the interface, write the code and, when the product needs one, connect the device.
 
-<img src="assets/profile-v2.svg" width="100%" alt="Mitra profile terminal: role, focus, current stack and learning direction" />
+**[Portfolio and CV](https://mitrazahiri.github.io/)** · **[Behance](https://www.behance.net/mitrazahiri98)** · **[LinkedIn](https://www.linkedin.com/in/mitra-zahiri/)** · **[Email](mailto:mitraazahiri@gmail.com)**
 
-I design products and I build them, **from idea to working app**. I like things people can **see, touch, and interact with**: I plan the user flow, design the interface, write the code and, when the product needs one, connect the device.
+## Things I make
 
-The loop I keep coming back to is **real-world input → communication → state / behavior → interface → user reaction**.
+<a href="https://mitrazahiri.github.io/lcd-mockup-studio/"><img src="assets/card-lcd.svg" width="32%" alt="LCD Mockup Studio: Screens in, C code out. Live." /></a>
+<a href="https://mitrazahiri.github.io/Portfolio/"><img src="assets/card-city.svg" width="32%" alt="A City Inside My Head: A 3D town you walk through. Live." /></a>
+<a href="https://github.com/MitraZahiri/MeetRa"><img src="assets/card-meetra.svg" width="32%" alt="MeetRa: Adventure with Persian legends. Playable prototype." /></a>
+<a href="https://github.com/MitraZahiri/GHARAR"><img src="assets/card-gharar.svg" width="32%" alt="GHARAR: An app for couples. In development." /></a>
+<a href="https://github.com/MitraZahiri/noname"><img src="assets/card-noname.svg" width="32%" alt="NoName: A companion with moods. In progress." /></a>
+<a href="https://github.com/MitraZahiri/ray-os"><img src="assets/card-ray.svg" width="32%" alt="RĀY: A pocket device that smells. Concept." /></a>
 
-<br>
+- **[LCD Mockup Studio](https://github.com/MitraZahiri/lcd-mockup-studio)** turns an image into C code for small displays, and the code back into an image. Edit either side and the other follows. 112 automated tests.
+- **[A City Inside My Head](https://github.com/MitraZahiri/Portfolio)** is a seaside town in first person, built with Three.js. New rooms are on the way.
+- **[MeetRa](https://github.com/MitraZahiri/MeetRa)** is a mobile adventure game with 7 realms and 140 places. Flutter and Flame.
+- **[GHARAR](https://github.com/MitraZahiri/GHARAR)** is a private journal and daily questions for couples. Answers open when both have replied. Flutter and Firebase.
+- **[NoName](https://github.com/MitraZahiri/noname)** is a character whose energy, mood and bond change how it behaves. Flutter.
+- **[RĀY](https://github.com/MitraZahiri/ray-os)** is early research on a device that reads scents and shows them on a round display. ESP32-S3.
 
-## ⚡ Product shelf
+## At work
 
-<a href="https://github.com/MitraZahiri/lcd-mockup-studio"><img src="assets/projects-v2.svg" width="100%" alt="Featured projects: LCD Mockup Studio, GHARAR, NoName and RAY" /></a>
+At Elektral in İzmir I designed and built the interface of Android-based vending machines as a working prototype, for 5, 10, 21 and 43 inch displays, connected to the machine over USB.
 
-**[LCD Mockup Studio](https://github.com/MitraZahiri/lcd-mockup-studio)**: live. A browser editor for small displays: image to C bitmap, hex to image, and a two-way pixel editor. 112 automated tests.  
-**[A City Inside My Head](https://mitrazahiri.github.io/Portfolio/)**: live, new rooms on the way. A 3D seaside town you walk through in first person, built with Three.js.  
-**[MeetRa](https://github.com/MitraZahiri/MeetRa)**: playable prototype. A mobile action-adventure game with Persian legends, 7 realms and 140 places. Flutter and Flame.  
-**[GHARAR](https://github.com/MitraZahiri/GHARAR)**: in development. An app for couples: journal, daily questions with mutual reveal and a compatibility game. Flutter and Firebase.  
-**[NoName](https://github.com/MitraZahiri/noname)**: in progress. A companion character whose state changes how it behaves. Flutter.  
-**[RĀY](https://github.com/MitraZahiri/ray-os)**: concept and early research. A pocket device that reads scents and shows them on a round display. ESP32-S3.
-
-**At work:** at Elektral in İzmir I designed and built the interface of Android-based vending machines as a working prototype, for 5, 10, 21 and 43 inch displays, connected to the machine over USB.
-
-[Portfolio and CV](https://mitrazahiri.github.io/) · [Behance](https://www.behance.net/mitrazahiri98) · [LinkedIn](https://www.linkedin.com/in/mitra-zahiri/)
-
-<br>
-
-<img src="assets/toolbox-v2.svg" width="100%" alt="Mitra's engineering toolbox and learning path" />
-
-### 🎛️ How I build
-
-My design background influences how I engineer. Visual identity, motion and UI taught me to care about how a system **feels**; software taught me to care about why it **works**.
-
-When something breaks, I want visibility: **logs, state, data flow and reproducible evidence**. When something works, I want to understand enough of the system to improve it rather than treating it as magic.
-
-> I don't collect technologies for a badge wall. I learn them when they help me understand a system or build a better product.
-
-<div align="center">
-
-### CURRENT QUEST
-
-**product design × software × the physical world**
-
-`IDEA → SYSTEM → INTERACTION → WORKING PRODUCT`
-
-</div>
+<img src="assets/tools.svg" width="100%" alt="Tools: UI / UX, Design systems, Brand identity, Illustration, Flutter, Android, JavaScript, Three.js, Firebase, USB devices, ESP32" />
