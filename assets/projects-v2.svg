@@ -53,7 +53,7 @@
     </g>
     <g class="in" style="animation-delay:1.4s">
       <text x="66" y="300" fill="#e8ece9" font-size="13">image ⇄ C bitmap · pixel editor</text>
-      <text x="66" y="336" fill="#899aa2" font-size="12">JS · Canvas · CI · 109 tests</text>
+      <text x="66" y="336" fill="#899aa2" font-size="12">JS · Canvas · CI · 112 tests</text>
       <circle class="live" cx="72" cy="385" r="5" fill="#63e6d3"/>
       <text x="84" y="390" fill="#63e6d3" font-size="13">LIVE ON GITHUB PAGES</text>
     </g>
@@ -71,9 +71,9 @@
     <path class="heart fb" d="M459 200c-6-9-20-4-15 7l15 14 15-14c5-11-9-16-15-7z" fill="#f5ac1f"/>
     <g class="in" style="animation-delay:1.6s">
       <text x="348" y="300" fill="#e8ece9" font-size="13">journal · questions · games</text>
-      <text x="348" y="336" fill="#899aa2" font-size="12">Flutter · Dart · CI</text>
+      <text x="348" y="336" fill="#899aa2" font-size="12">Flutter · Firebase · CI</text>
       <circle class="live" cx="354" cy="385" r="5" fill="#ffb84d"/>
-      <text x="366" y="390" fill="#ffb84d" font-size="13">RELEASED v1.0.3</text>
+      <text x="366" y="390" fill="#ffb84d" font-size="13">IN DEVELOPMENT</text>
     </g>
   </g>
 

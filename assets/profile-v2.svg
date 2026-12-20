@@ -50,9 +50,9 @@
       <text class="k" x="62" y="300" style="animation-delay:3.3s">STATUS</text>
     </g>
     <g fill="#e8ece9">
-      <text clip-path="url(#c1)" x="230" y="110">Software Engineer · Flutter &amp; Android</text>
-      <text clip-path="url(#c2)" x="230" y="148">Interfaces for real devices · interactive &amp; connected products</text>
-      <text clip-path="url(#c3)" x="230" y="186">State · behavior · UI · architecture · debugging</text>
+      <text clip-path="url(#c1)" x="230" y="110">Product Designer &amp; Developer</text>
+      <text clip-path="url(#c2)" x="230" y="148">Digital products, from idea to working app and device</text>
+      <text clip-path="url(#c3)" x="230" y="186">User flows · UI · design systems · behavior · architecture</text>
       <text clip-path="url(#c4)" x="230" y="224">Flutter · Dart · Android / AOSP · USB device comms · JavaScript</text>
       <text clip-path="url(#c5)" x="230" y="262">C/C++ · OS · networking · concurrency · embedded fundamentals</text>
       <g clip-path="url(#c6)">
