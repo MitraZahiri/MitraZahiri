@@ -20,8 +20,3 @@ I design products and I build them, **from idea to working app**. I plan the use
 - **[NoName](https://github.com/MitraZahiri/noname)** is a character whose energy, mood and bond change how it behaves. Flutter.
 - **[RĀY](https://github.com/MitraZahiri/ray-os)** is early research on a device that reads scents and shows them on a round display. ESP32-S3.
 
-## At work
-
-At Elektral in İzmir I designed and built the interface of Android-based vending machines as a working prototype, for 5, 10, 21 and 43 inch displays, connected to the machine over USB.
-
-<img src="assets/tools.svg" width="100%" alt="Tools: UI / UX, Design systems, Brand identity, Illustration, Flutter, Android, JavaScript, Three.js, Firebase, USB devices, ESP32" />
